@@ -6,11 +6,8 @@ Origem no canto da frente junto à parede A. x cresce para a parede B (0 a 7,45 
 
 ## Regra das cotas
 
-- Cota vermelha, na folha Estrutura: de eixo a eixo dos pilares.
-- Cota azul, na folha Cotas: de face a face da arquitetura.
-- Cota cinza: total dos eixos (7,45 m e 10,20 m) na Estrutura, e trechos do envelope na Vedação.
-- Cotas da peça (folha, vão, puxador) ficam na folha Esquadrias.
-- Texto em metros, com vírgula. Cada rótulo abaixo fecha com o comprimento do traço. Nenhum texto precisou ser corrigido.
+- Cota azul (`#1a56c4`): utilizada em todas as cotas do desenho — eixo a eixo na Estrutura, totais (7,45 m e 10,20 m), trechos da Vedação, face a face na folha Cotas e peças nas Esquadrias.
+- Texto em metros, com vírgula. Cada rótulo fecha com o comprimento do traço.
 
 ## Folhas
 
@@ -40,11 +37,12 @@ Totais dos eixos externos: 7,45 m e 10,20 m.
 
 ### Vedação
 
-Paredes em faixa preenchida de 14 cm, não um traço no eixo. O envelope encosta a face externa no bordo e cresce para dentro da casa.
+Paredes em faixa preenchida de 14 cm, não um traço no eixo. **Observação:** conforme o desenho vigente em `app.js`, as paredes **A** e **C** ficam **para fora** das linhas de referência (`x = 0` e `y = 14,20`), preservando as medidas internas livres (`3,33 m` e `5,295 m`). A parede **B** encosta a face externa no bordo (`x = 7,45`) e cresce para dentro.
 
-- Parede A (esquerda, cega): x 0 a 0,14, de y 4,00 a 14,20.
-- Parede C (fundo, subsolo, cega): y 14,06 a 14,20, de x 0 a 7,45.
-- Parede B, trechos cheios: x 7,31 a 7,45, de y 7,20 a 10,37 e de y 10,37 a 14,20.
+- Parede A (esquerda, cega): x −0,14 a 0,00, de y 4,00 a 14,34 (face interna em x = 0).
+- Parede C (fundo, subsolo, cega): y 14,20 a 14,34, de x −0,14 a 7,45 (face interna em y = 14,20).
+- Dimensão externa total considerando as faixas de A e C: **7,59 × 10,34 m** (laje/eixos de referência: **7,45 × 10,20 m**).
+- Parede B, trechos cheios: x 7,31 a 7,45, de y 7,20 a 10,37 (com recortes das duas janelas altas) e de y 10,37 a 14,20 (cega).
 - A entrada da parede B, de y 4,00 a 7,20, não é parede cega. O trecho cheio nesse intervalo é a divisória abaixo.
 
 Divisórias internas: o valor gravado é o eixo; as faces ficam a 7 cm de cada lado.
@@ -70,11 +68,11 @@ As letras A, B e C deste envelope estão no painel lateral. Não se repetem dent
 
 ### Esquadrias
 
-Portas de giro, no eixo em que foram marcadas:
+Portas de giro, no eixo em que foram marcadas (todas abrindo para dentro do respectivo ambiente a partir do **corredor**):
 
-- (3,40; 7,285) – (3,40; 8,185), vão 0,90 m
-- (3,40; 9,035) – (3,40; 9,935), vão 0,90 m
-- (3,60; 10,32) – (4,50; 10,32), vão 0,90 m
+- **Banheiro:** (3,40; 7,285) – (3,40; 8,185), vão 0,90 m (acesso pelo corredor)
+- **Quarto casal:** (3,40; 9,035) – (3,40; 9,935), vão 0,90 m (**acesso pelo corredor**, nunca pelo banheiro)
+- **Quarto solteiro:** (3,60; 10,32) – (4,50; 10,32), vão 0,90 m (acesso pelo corredor)
 
 Vidro de correr da entrada, uma folha, rente à face interna da parede B (x 7,27 a 7,31). Vão entre a face da coluna da frente (y 4,14) e a face da divisória (y 5,7775).
 
@@ -83,12 +81,12 @@ Vidro de correr da entrada, uma folha, rente à face interna da parede B (x 7,27
 - Puxador 0,20 m
 - Fim do arraste 7,265 m
 
-Três folhas na frente, da parede A até a coluna (3,40; 4,00). Ficam na faixa do pilar, y 4,00 a 4,14, centradas em y 4,07. Sobreposição de 3 cm em cada encontro. Transpasse de 5,5 cm sobre a face x 3,265.
+Três folhas de **vidro temperado sem esquadria individual** (estilo Blindex, trilhos apenas em cima/embaixo) na frente, da parede A até a face da coluna (x = 3,265). Não entram no pilar. Ficam na faixa do pilar, y 4,00 a 4,14, centradas em y 4,07.
 
-- Fixa 1,11 m, a partir de x 0
-- Central 1,11 m
-- Puxador 1,16 m
-- Abertas, a central e a do puxador correm até a parede A. A terceira permanece fixa.
+- Fixa **1,09 m**, de x 0,00 a 1,09
+- Central **1,09 m**, de x 1,06 a 2,15 (sobreposição de **3 cm** com a fixa)
+- Puxador **1,14 m**, de x 2,125 a 3,265 (sobreposição de **2,5 cm** com a central, terminando rente à face do pilar)
+- Abertas, a central e a do puxador correm até a parede A e se recolhem atrás da folha fixa / pequena parede junto a A.
 
 Janela alta da frente, entre as faces x 3,535 e 7,18 (3,645 m), na mesma faixa y 4,00–4,14.
 

@@ -86,8 +86,8 @@ const walls = [
   { id: "B-ent", label: "Parede B — entrada", tipo: "abertura/entrada", comprimento: 3.20,
     aberturas: "Entrada 3,20 m (acesso principal)",
     x1: W, y1: B_ENTRADA.y0, x2: W, y2: B_ENTRADA.y1, color: "#6b7280", width: 2.5, dash: [5, 5] },
-  { id: "B-jan", label: "Parede B", tipo: "cega", comprimento: 3.17,
-    aberturas: "Trecho cego",
+  { id: "B-jan", label: "Parede B — janelas altas", tipo: "janela alta", comprimento: 3.17,
+    aberturas: "Alvenaria 0–1,40 m + 2 pares de janelas altas 1,40–2,55 m (coluna falsa no centro)",
     x1: W, y1: B_JANELA.y0, x2: W, y2: B_JANELA.y1, color: "#2b3140", width: 5 },
   { id: "B-ceg", label: "Parede B — trecho cego", tipo: "cega", comprimento: 3.83,
     aberturas: "Trecho cego",
@@ -250,7 +250,7 @@ function renderPortas() {
   const giro = portas.filter((p) => p.tipo !== "correr").length;
   if (giro) linhaLista(lista, `${giro}× porta de giro · folha 0,90 m · 90°`);
   linhaLista(lista, `Entrada, parede B: 1× folha de vidro ${fmt3(ENT_FOLHA)} m · vão livre ${fmt3(ENT_PASSAGEM)} m`);
-  linhaLista(lista, `Frente da cozinha: 1× folha com puxador ${fmt(F3_L1)} m · 1× folha central ${fmt(F3_L)} m · 1× folha fixa ${fmt(F3_L)} m`);
+  linhaLista(lista, `Frente da cozinha: 3× folhas de vidro temperado sem esquadria individual (1× fixa ${fmt(F3_L)} m · 1× central ${fmt(F3_L)} m · 1× puxador ${fmt(F3_L1)} m) · recolhem atrás da folha fixa / pequena parede em A`);
   const extras = new Map();
   for (const p of portas) {
     if (p.tipo !== "correr") continue;
